@@ -1,0 +1,22 @@
+{
+  "novedades": [
+    { "img": "img/noticia1.jpg", "titulo": "Nuevo torneo Call of Duty", "descripcion": "Se celebrará en 2025 con premios millonarios." },
+    { "img": "img/noticia2.jpg", "titulo": "PS5 Slim anunciada", "descripcion": "Sony lanza una versión más compacta de su consola." },
+    { "img": "img/noticia3.jpg", "titulo": "Xbox Game Pass se expande", "descripcion": "Ahora incluye más de 500 juegos disponibles en la nube." }
+  ],
+  "estrenos": [
+    { "img": "img/estreno1.jpg", "titulo": "Silent Hill Rebirth", "descripcion": "El esperado remake llega con gráficos de nueva generación." },
+    { "img": "img/estreno2.jpg", "titulo": "FIFA 26", "descripcion": "La nueva entrega incluye jugabilidad mejorada y gráficos hiperrealistas." },
+    { "img": "img/estreno3.jpg", "titulo": "Final Fantasy XVII", "descripcion": "Square Enix sorprende con una historia épica totalmente nueva." }
+  ],
+  "recomendaciones": [
+    { "img": "img/reco1.jpg", "titulo": "The Witcher 3", "descripcion": "Un RPG de mundo abierto imprescindible para todo gamer." },
+    { "img": "img/reco2.jpg", "titulo": "Red Dead Redemption 2", "descripcion": "Explora el salvaje oeste con un nivel de detalle impresionante." },
+    { "img": "img/reco3.jpg", "titulo": "Elden Ring", "descripcion": "Un viaje desafiante y visualmente espectacular." }
+  ],
+  "topten": [
+    { "img": "img/top1.jpg", "titulo": "The Last of Us Part II", "descripcion": "Ganador de múltiples premios al juego del año." },
+    { "img": "img/top2.jpg", "titulo": "God of War Ragnarok", "descripcion": "Kratos regresa con una épica batalla en los reinos nórdicos." },
+    { "img": "img/top3.jpg", "titulo": "Zelda: Breath of the Wild", "descripcion": "Una obra maestra del mundo abierto en Nintendo Switch." }
+  ]
+}
